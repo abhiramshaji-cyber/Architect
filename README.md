@@ -8,6 +8,7 @@ Coding agents generate structure faster than anyone reviews it. Architect puts t
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-8A2BE2.svg)](https://modelcontextprotocol.io)
+[![abhiramshaji-cyber/Architect MCP server](https://glama.ai/mcp/servers/abhiramshaji-cyber/Architect/badges/score.svg)](https://glama.ai/mcp/servers/abhiramshaji-cyber/Architect)
 
 </div>
 
